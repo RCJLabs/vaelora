@@ -1,5 +1,7 @@
 # Vaelora
 
+An early sketch of the Vaelora world. Not canon; the story has since changed.
+
 Playable build for GitHub Pages.
 
 Custom domain: https://vaelora.rcjlabs.com
